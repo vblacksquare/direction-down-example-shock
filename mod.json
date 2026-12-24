@@ -1,0 +1,11 @@
+{
+	"id": "example_shock",
+	"name": "Example: Shock Tip",
+	"version": "1.0.0",
+	"author": "Direction Down",
+	"repo": "vblacksquare/direction-down-example-shock",
+	"api": "1.0",
+	"side": "both",
+	"entry": "main.gd",
+	"languages": ["ru", "en"]
+}
